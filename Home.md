@@ -12,7 +12,7 @@ kalder generateGrid
    ### generateGrid
         kald clearApp
         looper gennem myImages og sender url til createCard
-   ### cerateCard
+   ### createCard
         kræver en url
         opretter et article tag
         i article tag skal der oprettes et img tag med src fra tilsendt url
