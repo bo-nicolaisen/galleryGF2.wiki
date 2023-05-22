@@ -7,8 +7,7 @@
 
    ### pageload event
 kalder generateGrid
- 
-kalder generateGrid
+
 
    ### generateGrid
         kald clearApp
