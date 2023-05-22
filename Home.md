@@ -4,6 +4,10 @@
       myApp  reference til app dom element 
 
    ## Funktioner
+
+   ### initApp
+kalder generateGrid
+
    ### generateGrid
         kald clearApp
         looper gennem myImages og sender url til createCard
