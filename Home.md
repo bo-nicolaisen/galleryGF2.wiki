@@ -5,7 +5,9 @@
 
    ## Funktioner
 
-   ### initApp
+   ### pageload event
+kalder generateGrid
+ 
 kalder generateGrid
 
    ### generateGrid
